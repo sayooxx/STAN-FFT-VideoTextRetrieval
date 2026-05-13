@@ -1,0 +1,34 @@
+{
+  "model": "STAN",
+  "backbone": "CLIP ViT-B/32",
+  "dataset": "MSR-VTT",
+  "temporal_module": "Self-Attention",
+  "training": {
+    "epochs": 10,
+    "batch_size": 16,
+    "gpus": 2,
+    "gpu_model": "NVIDIA L4",
+    "time_per_epoch_min": 51,
+    "total_time_hours": 8.5
+  },
+  "epoch_results": [
+    {"epoch": 1,  "R@1": 39.7, "R@5": 69.4, "R@10": 79.3, "MdR": 2.0},
+    {"epoch": 2,  "R@1": 43.0, "R@5": 71.7, "R@10": 79.9, "MdR": 2.0},
+    {"epoch": 3,  "R@1": 44.3, "R@5": 70.7, "R@10": 80.4, "MdR": 2.0},
+    {"epoch": 4,  "R@1": 44.4, "R@5": 71.7, "R@10": 81.3, "MdR": 2.0},
+    {"epoch": 5,  "R@1": 44.6, "R@5": 72.3, "R@10": 80.9, "MdR": 2.0},
+    {"epoch": 6,  "R@1": 43.6, "R@5": 71.5, "R@10": 80.6, "MdR": 2.0},
+    {"epoch": 7,  "R@1": 43.6, "R@5": 71.0, "R@10": 80.5, "MdR": 2.0},
+    {"epoch": 8,  "R@1": 43.5, "R@5": 69.5, "R@10": 79.4, "MdR": 2.0},
+    {"epoch": 9,  "R@1": 41.7, "R@5": 70.4, "R@10": 79.7, "MdR": 2.0},
+    {"epoch": 10, "R@1": 41.6, "R@5": 71.0, "R@10": 80.7, "MdR": 2.0}
+  ],
+  "best_result": {
+    "epoch": 5,
+    "R@1": 44.6,
+    "R@5": 72.3,
+    "R@10": 80.9,
+    "MdR": 2.0,
+    "MnR": 14.25
+  }
+}
